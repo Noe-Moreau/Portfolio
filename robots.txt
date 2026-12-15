@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://lea-martin.dev/sitemap.xml
